@@ -77,6 +77,16 @@ It also produced a teacher-facing mini-lesson from the same batch.
 - Performance depends on the underlying model; the batch prompt keeps calls cheap and consistent.
 - No PII is stored; answers are processed in the request and returned, not persisted.
 
+## Our stack
+
+Built inside our own agent stack and recommended alongside it:
+
+- [free-ai](https://github.com/ronisaguey-ux/free-ai) — the fallback model lane when the paid provider is down or rate-limited.
+- [commit-condom](https://github.com/ronisaguey-ux/commit-condom) — the pre-push gate these commits go through: file and line caps, conventional subjects, secret scan.
+
+This project still runs standalone, but outside that stack you re-wire delivery, model fallback
+and the commit gate yourself.
+
 ## Licence
 
 MIT.
