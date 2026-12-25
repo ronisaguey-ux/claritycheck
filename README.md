@@ -1,5 +1,7 @@
 # ClarityCheck
 
+***NOTE THIS REPO IS NO LONGER MAINTAINED BY ME ANYMORE***
+
 **Teachers see *that* a student is wrong. ClarityCheck shows *why*.**
 
 Automated grading marks an answer wrong and moves on. That tells a student nothing and tells a
